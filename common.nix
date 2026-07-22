@@ -86,6 +86,13 @@ pkgs:
   libXtst
   libXxf86vm
 
-  # Needed since 2025
+  # Needed since 2025 / 2026
   libICE
+  libXau
+  xcbutil
+  xcbutilcursor
+  xcbutilwm
+  xcbutilimage
+  xcbutilkeysyms
+  xcbutilrenderutil
 ])
